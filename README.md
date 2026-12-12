@@ -45,7 +45,7 @@ Published on npm as [`reddit-scraper-mcp`](https://www.npmjs.com/package/reddit-
 | --- | --- |
 | `search_reddit` | Keyword search across Reddit or one subreddit; sort, time window, date range; matching comments and post threads on by default. Brand monitoring, lead discovery, "what is Reddit saying about X". |
 | `scrape_reddit_urls` | Post permalinks (with the full thread), `/user/<name>/` profiles, subreddit listing URLs, search-page URLs. |
-| `scrape_subreddit` | Bulk posts from one or more subreddits, optionally date-bounded; comment threads on by default. |
+| `scrape_subreddit` | Bulk posts from one or more subreddits, optionally date-bounded or in one sort (`sort`, `time`: for example the top posts of the week); comment threads on by default. |
 
 Environment:
 
