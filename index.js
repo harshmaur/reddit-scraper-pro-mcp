@@ -106,6 +106,8 @@ server.registerTool(
       "Pull posts from one or more subreddits in bulk (far more than a single listing page), optionally limited to a date window and optionally with each post's comments. Use for building a dataset of a community, trend analysis, or 'what has r/X been discussing since <date>'. Subreddit names only, not post links.",
     inputSchema: {
       subreddits: z.array(z.string().min(1)).min(1).max(20).describe("e.g. ['SaaS', 'r/startups']"),
+      sort: z.enum(["hot", "new", "top", "rising"]).optional().describe("One listing in this order instead of the full subreddit scrape. Use 'top' with time for 'top posts of the week'"),
+      time: z.enum(["hour", "day", "week", "month", "year"]).optional().describe("Period for sort 'top' only; all time when omitted"),
       postedAfter: date,
       postedBefore: date,
       includeCommentThreads: z.boolean().default(true).describe("Fetch comments under each post (multiplies result count; false for posts only)"),
@@ -118,6 +120,8 @@ server.registerTool(
     reply(
       await runActor({
         subredditUrls: a.subreddits,
+        subredditSort: a.sort,
+        subredditTime: a.time,
         postedAfter: a.postedAfter,
         postedBefore: a.postedBefore,
         crawlCommentsPerPost: a.includeCommentThreads,
