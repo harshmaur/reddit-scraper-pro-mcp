@@ -1,5 +1,7 @@
 # Reddit Scraper MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-harshmaur-reddit-scraper-pro-mcp-b186df72/badge.svg)](https://www.tensorblock.co/mcp/servers/github-harshmaur-reddit-scraper-pro-mcp-b186df72)
+
 MCP server for the [Reddit Scraper](https://apify.com/harshmaur/reddit-scraper?fpr=tl88um) Apify Actor. Gives Claude, Cursor, Codex, Windsurf, ChatGPT and any other MCP client three tools for Reddit as structured JSON: keyword search, URL scraping with full comment threads, and bulk subreddit pulls. No Reddit API key, no login. Billed per result on Apify ($2 per 1,000 results, less with Apify plan discounts; the free plan covers small runs).
 
 > **Reddit API and RSS shutdown.** Reddit stops accepting new API access requests on 2026-10-31. Reddit RSS feeds stop on 2026-11-13. This server does not use a Reddit API key, a Reddit app or RSS, so neither date changes your setup.
